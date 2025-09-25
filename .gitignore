@@ -1,0 +1,35 @@
+# Entornos virtuales Python
+env/
+venv/
+.env
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Base de datos y archivos temporales
+*.sqlite3
+*.db
+chroma_db/
+*.log
+
+# Node.js / Frontend  
+node_modules/
+.next/
+.nuxt/
+dist/
+build/
+.turbo/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+Python es un lenguaje de programación de alto nivel, interpretado y de propósito general.
+Es conocido por su sintaxis clara y legible.
+Python tiene una amplia biblioteca estándar y un ecosistema rico de paquetes.
+Es muy popular en desarrollo web, ciencia de datos, inteligencia artificial y automatización.
+Python soporta múltiples paradigmas de programación incluyendo orientado a objetos y funcional.
+La comunidad de Python es muy activa y colaborativa.

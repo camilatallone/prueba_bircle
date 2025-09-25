@@ -1,0 +1,5 @@
+LlamaIndex es un framework de datos para aplicaciones de LLM (Large Language Models). 
+Permite conectar datos personalizados con grandes modelos de lenguaje de manera eficiente.
+LlamaIndex facilita la indexación, búsqueda y recuperación de información de documentos.
+Es especialmente útil para crear sistemas de preguntas y respuestas basados en documentos específicos.
+Puede trabajar con múltiples tipos de documentos como PDF, texto plano, CSV y más.

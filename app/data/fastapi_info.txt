@@ -1,0 +1,4 @@
+FastAPI Es un framework moderno de desarrollo web orientado a la creación de interfaces de programación de aplicaciones (APIs) que se destaca por su velocidad de ejecución, facilidad de uso y soporte para programación asíncrona.
+Facilita la validación automática de datos, la documentación interactiva de las rutas y una integración sencilla con estándares abiertos como OpenAPI y JSON Schema.
+Está diseñado para maximizar el rendimiento y la productividad de los desarrolladores.
+Tiene un rendimiento muy alto, comparable a NodeJS y Go.
